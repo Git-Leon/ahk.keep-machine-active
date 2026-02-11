@@ -14,4 +14,5 @@
 
 
 ^+F3::
-	run AutoHotkey.exe flubber.ahk ; create new
+	MsgBox "Periodic clicks stopping..."
+	run AutoHotkey.exe "%A_ScriptFullPath%" ; create new	
