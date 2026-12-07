@@ -14,5 +14,5 @@
 
 
 ^+F3::
-	MsgBox "Periodic clicks stopping..."
+	MsgBox "Periodic screenshots stopping..."
 	run AutoHotkey.exe "%A_ScriptFullPath%" ; create new	
